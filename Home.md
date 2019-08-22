@@ -68,4 +68,4 @@ params
 
 ### POST /api/v1/fav/add'
 
-### delete /api/v1/fav/fav.id
+### DELETE /api/v1/fav/fav.id
